@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.catalo-ai/catalo",
+  "title": "Catalo.ai",
+  "description": "AI-curated book catalog that eliminates hallucinations and surfaces lesser-known titles.",
+  "websiteUrl": "https://catalo.ai",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://catalo.ai/mcp"
+    }
+  ]
+}
