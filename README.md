@@ -2,9 +2,9 @@
 
 ## Find Books You'll Actually Finish
 
-> You know what you like in a book,
-> You just haven't had a good way to search for it.
-> Until now...
+You know what you like in a book,\
+You just haven't had a good way to search for it.\
+*Until now...*
 
 [Catalo.ai](https://catalo.ai) is an AI-curated book catalog built for readers who are tired of vague recommendations.
 Search by mood, theme, pacing, genre, and more — without hallucinated titles or the same 10 books everyone already
@@ -28,9 +28,13 @@ knows.
 
 ## Connecting
 
-**Server URL:** `https://catalo.ai/mcp`
-**Transport:** Streamable HTTP
-**Auth:** OAuth 2.0 (your client will handle this automatically)
+To use Catalo.ai's MCP server, configure the following MCP server in a compatible AI client:
+
+| Property | Value                                                    |
+|----------|----------------------------------------------------------|
+| **Server** | `https://catalo.ai/mcp`                                  |
+| **Transport** | Streamable HTTP                                          |
+| **Auth** | OAuth 2.0 (your client should handle this automatically) |
 
 When you connect, your AI client will walk you through a quick OAuth login to link your Catalo.ai account. After that,
 everything just works.
@@ -87,10 +91,3 @@ Save or update a bookmark for a book, with an optional personal note.
 
 - *"Analyze the books I've read, want to read, and the books I've dropped, then give me insights into my reading
   habits."*
-
----
-
-## Links
-
-- **Website:** [catalo.ai](https://catalo.ai)
-- **MCP Endpoint:** [catalo.ai/mcp](https://catalo.ai/mcp)
